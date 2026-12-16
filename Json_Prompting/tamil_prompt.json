@@ -1,1 +1,55 @@
-
+{
+  "prompts": [
+    {
+      "id": 1,
+      "title": "Veena Maestro",
+      "subject": "An elderly South Indian Carnatic veena player with silver-white hair and a sandal and vibhuti mark on his forehead, wearing a white veshti and a cream angavastram with a gold border draped over his shoulders",
+      "composition": "Medium shot at eye level, seated cross-legged on a woven mat, with the veena resting across his lap. The vocalist sits beside him and the flautist is softly visible on his left. The Brihadisvara vimana is in the background",
+      "action": "Plucking the strings with a calm, absorbed expression, his eyes lowered towards the veena, and his fingers moving along the frets",
+      "location": "The stone-paved courtyard of the Brihadisvara Temple, Thanjavur, at dusk during the festival, with rows of small oil lamps, flower rangoli and marigold garlands hanging from the pillars",
+      "esthetic": "Warm golden-hour light, rich amber and saffron palette, a twilight sky of soft blue and orange, shallow depth of field, cinematic photorealism, soft film grain"
+    },
+    {
+      "id": 2,
+      "title": "Carnatic Vocalist",
+      "subject": "A middle-aged female Carnatic vocalist seated at the centre of the ensemble in a deep maroon Kanchipuram silk saree with a gold zari border, jasmine flowers in her hair, gold temple jewellery, a long necklace, jhumka earrings and a red kumkum bindi",
+      "composition": "Centred, eye-level shot with the veena player on her left and the violinist on her right, all on the same woven mat. The temple tower rises symmetrically behind her",
+      "action": "Singing with an open, joyful expression, with one hand gently raised in a graceful gesture and the other resting on her lap to keep the tala",
+      "location": "The central courtyard of the Thanjavur Big Temple during an evening festival, with lit brass lamps, banana trees and festival decorations",
+      "esthetic": "Soft, warm lamp and twilight lighting, warm skin tones, a regal and devotional mood, photorealistic with rich Tanjore-style gold accents"
+    },
+    {
+      "id": 3,
+      "title": "Mridangam Artist",
+      "subject": "A young mridangam artist with a beaming smile, wearing a cream silk kurti (kurta) with gold-bordered veshti, fully clothed with no bare chest, seated on a low wooden stand",
+      "composition": "Three-quarter view from the right side of the group, with the mridangam angled in the foreground. The vocalist and violinist are softly visible behind him, and a rangoli of flowers and lamps lies at his feet",
+      "action": "Playing the mridangam with both hands, his head slightly tilted and a happy expression, keeping time with the vocalist",
+      "location": "The temple courtyard on the right side of the ensemble, with seated devotees in sarees and veshtis watching quietly in the background",
+      "esthetic": "Warm, natural dusk light, crisp detail on the fabric and the drum, vibrant earthy tones, joyful and lively mood, cinematic photorealism"
+    },
+    {
+      "id": 4,
+      "title": "Violin Virtuoso",
+      "subject": "A bespectacled senior violinist with silver hair, wearing a white kurta and white veshti, with a vibhuti mark on his forehead and a calm, serene expression, seated cross-legged on the mat",
+      "composition": "Medium shot, seated to the right of the vocalist, with the violin held at his shoulder and the bow extended diagonally. Carved stone pillars and glowing lamps recede in the background",
+      "action": "Drawing the bow across the strings in a soulful raga, in sync with the vocalist, his eyes focused on the instrument",
+      "location": "The paved courtyard of the Thanjavur Big Temple at dusk, with devotees seated on the floor and the glowing gopuram behind",
+      "esthetic": "Intimate, meditative mood, soft warm lighting with teal-and-gold dusk tones, fine art photography, subtle haze from incense"
+    },
+    {
+      "id": 5,
+      "title": "Flute Master",
+      "subject": "A graceful bansuri and venu flautist in a pale yellow-cream silk kurta and matching veshti with a gold-bordered angavastram, with no garland or flower necklace, seated cross-legged on the left side of the mat",
+      "composition": "Medium full-body shot placed on the left of the ensemble, facing slightly towards the vocalist, with the long wooden flute held to his right. Marigold-decorated pillars and a banana tree frame the left edge, and the illuminated Brihadisvara vimana fills the background",
+      "action": "Playing the long wooden flute with eyes closed and fingers moving gracefully over the holes, immersed in the music",
+      "location": "The temple's front courtyard in Thanjavur at dusk, with oil lamps, flower rangoli and a few worshippers sitting in the distance",
+      "esthetic": "Serene and warm, a balance of soft blue twilight and amber lamp glow, gentle bloom, photorealistic, ultra-detailed"
+    }
+  ],
+  "global_parameters": {
+    "aspect_ratio": "16:9",
+    "quality": "ultra-detailed, 8K",
+    "scene_note": "All five musicians sit on woven reed mats in a semicircle, in this order from left to right: flautist, veena player, vocalist (centre), violinist, mridangam artist. The Brihadisvara Temple vimana is at the back, and there are devotees seated on the right side.",
+    "negative_prompt": "modern clothing, microphones, blurry faces, extra fingers, distorted instruments, text, watermark, logos, garland on flautist, bare-chested musician, nadaswaram, thavil, extra musicians"
+  }
+}
